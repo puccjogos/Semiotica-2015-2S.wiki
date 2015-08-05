@@ -2,4 +2,4 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de **Se
 
 ### Aulas
 
-- 05/08 - [[Introdução à semiótica]]
+#### 05/08 - **[[Introdução à semiótica]]**
