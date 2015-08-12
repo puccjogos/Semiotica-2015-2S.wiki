@@ -22,6 +22,8 @@ Signo que está fundamentado na sua existência singular como forma de relação
 
 Signo que está fundamentado em leis e abstrações operativas, como convenções culturais. *Ex.: palavra escrita -> significado da palavra*.
 
+![](http://simuladodetranbrasil.com.br/wp-content/uploads/2015/02/placas-de-transito-de-advert%C3%AAncia-simulado-detran.jpg)
+
 ### Relações signo-objeto
 
 Existem três tipos de relações entre signos e seus objetos, baseadas nas categorias de signos apresentadas anteriormente. A relação do signo com seu objeto depende diretamente de como aquele signo está fundamentado. Para melhr entender essas relações, é importante esclarecer a diferença entre *objeto imediato* e *objeto dinâmico*.
@@ -37,7 +39,7 @@ Peirce divide ícones em três níveis, dependendo de qual é sua semelhança co
 
 - **Imagem** estabelece uma semelhança puramente no nível de aparência. *Ex.: desenho de um cachimbo.*
 - **Diagrama** estabelece uma semelhança através das relações internas que o signo exibe e as relaçoes internas de seu objetio dinâmico. *Ex.: mapa do metrô*.
-- Metáfora estabelecce semelhança pelo significado do representante e do representado. *Ex.: Capitú e seus olhos oblíquos de cigana*.
+- **Metáfora** estabelece semelhança pelo significado do representante e do representado. *Ex.: Capitú e seus olhos oblíquos de cigana*.
 
 #### Índice
 
