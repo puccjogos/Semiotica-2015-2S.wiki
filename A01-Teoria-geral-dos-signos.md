@@ -12,6 +12,8 @@ O signo está baseado em três qualidades das coisas: suas propriedades formais,
 
 Signo que está fundamentado na suas qualidades formais e que representa por similaridade com seu objeto dinâmico. *Ex.: azul-claro -> céu*.
 
+![Retrato legume](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Arcimboldovertemnus.jpeg/250px-Arcimboldovertemnus.jpeg)
+
 #### Sin-signo
 
 Signo que está fundamentado na sua existência singular como forma de relação com seu objeto dinâmico. *Ex.: fumaça -> fogo*.
