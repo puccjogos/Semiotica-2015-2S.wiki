@@ -53,3 +53,14 @@ Arlequim
 ![Anfiteatro grego](http://portaldoprofessor.mec.gov.br/storage/discovirtual/aulas/3850/imagens/teatrogrego.jpg)
 
 ## E nos jogos?
+
+## Atividade
+
+Assitir [este vídeo](https://www.youtube.com/watch?v=QCSXEKHL6fc).
+
+Buscar os significados dos 4 conceitos listados abaixo e pensar um exemplo para cada um deles em algum jogo:
+
+- Feedback
+- Modelo conceitual (conceptual model)
+- Affordance
+- Gulf of evaluation
