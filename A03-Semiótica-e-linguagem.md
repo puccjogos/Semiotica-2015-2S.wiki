@@ -6,7 +6,7 @@ Aula ministrada no dia 19/08/2015.
 
 Toda mídia tem um suporte e uma história de seu desenvolvimento. Cada suporte tem um conjunto de propriedades materiais e tecnológicas, uma estrutura própria, um conjunto de convenções dominantes e um repertório de outras obras com as quais dialoga, tanto da própria mídia em questão quanto de outras.
 
-Nesta aula, vamos analisar um conjunto de obras de diferentes mídias e contextos históricos, buscando aplicar de forma exploratória os conceitos de semiótica discutidos nas aulas anteriores da disciplina. Em alguns cassos, vamos olhar para mecanismos de significado semehante em diversas mídias como forma de buscar a especificidade de cada meio, e em outras vamos olhar para os exemplos em sua sintaxe e semântica.
+Nesta aula, vamos analisar um conjunto de obras de diferentes mídias e contextos históricos, buscando aplicar de forma exploratória os conceitos de semiótica discutidos nas aulas anteriores da disciplina. Em alguns cassos, vamos olhar para mecanismos de significado semelhante em diversas mídias como forma de buscar a especificidade de cada meio, e em outras vamos olhar para os exemplos em sua sintaxe e semântica.
 
 ### Exemplos para análise
 
