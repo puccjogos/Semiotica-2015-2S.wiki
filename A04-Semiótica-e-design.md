@@ -1,4 +1,4 @@
-Aula ministrada no dia 26/08/15.
+Aula ministrada no dia 02/09/15.
 
 ---
 
