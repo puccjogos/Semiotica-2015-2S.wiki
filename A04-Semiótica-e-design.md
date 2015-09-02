@@ -34,6 +34,8 @@ De certa forma, é um conceito que faz uma ponte entre as materialidades de um o
 
 A execução acontece nas etapas 2, 3 e 4, enquanto a avaliação acontece nas etapas 5, 6 e 7. Donald Norman identifica dois golfos, ou gargalos, na ação humana: o golfo de execução o de avaliação. Ambos significam que uma ou mais etapa da ação não está acontecendo apropriadamente.
 
+![](https://scontent.cdninstagram.com/hphotos-xfa1/t51.2885-15/s320x320/e15/11386433_394163820787257_1446601553_n.jpg)
+
 ## Referências
 
 - NORMAN, D. **The Design of Everyday Things.** Revised ed. New York, New York: Basic Books, 2013.
