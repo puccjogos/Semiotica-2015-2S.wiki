@@ -34,7 +34,7 @@ Vamos discutir alguns tópicos baseados no processo de simulação:
 
 ## Referências
 
-- FRASCA, GONZALO. **Simulation versus Narrative: Introduction to Ludology**. In: Video/Game/Theory. Edited by Mark J.P. Wolf and Bernard Perron. Routledge, 2003.
+- FRASCA, GONZALO. **[Simulation versus Narrative: Introduction to Ludology](https://dl.dropboxusercontent.com/u/18325132/Leituras/FRASCA%2C%20G%20-%202003%20-%20Simulation%20vs%20Narrative.pdf)**. In: Video/Game/Theory. Edited by Mark J.P. Wolf and Bernard Perron. Routledge, 2003.
 - FRASCA, GONZALO. **Simulation versus Representation**. 2001. Disponível em [Ludology.org](http://www.ludology.org/articles/sim1/simulation101.html).
 - FRIEDMAN, T. **The Semiotics of SimCity**. First Monday, v. 4, n. 4, 5 abr. 1999. Disponível em <http://ojs-prod-lib.cc.uic.edu/ojs/index.php/fm/article/view/660/575>
 
