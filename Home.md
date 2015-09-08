@@ -2,7 +2,7 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Sem
 
 ## Aulas
 
-### 09/09 - [[A05 Além da representação]]
+### 09/09 - [[A05 Simulação e representação]]
 
 ##### 02/09 - [[A04 Semiótica e design]]
 ##### 19/08 e 26/08 - [[A03 Semiótica e linguagem]]
