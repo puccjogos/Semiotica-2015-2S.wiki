@@ -9,6 +9,6 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Sem
 ##### 12/08 - [[A02 Teoria geral dos signos]]
 ##### 05/08 - [[A01 Introdução à semiótica]]
 
-### Exercícios
+## Exercícios
 
 ### 15/09 - [[E01 Definições de jogos]]
