@@ -2,8 +2,7 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Sem
 
 ## Leituras
 
-#### 30/09 - [Game Classification and Game Design: Construction Through Critical Analysis - 
-Christian Elverdam](https://db.tt/LCLqyupi)
+#### 30/09 - [Game Classification and Game Design: Construction Through Critical Analysis - Christian Elverdam](https://db.tt/LCLqyupi)
 
 ## Aulas
 ##### 09/09 - [[A05 Simulação e representação]]
