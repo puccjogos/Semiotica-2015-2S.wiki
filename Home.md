@@ -1,8 +1,12 @@
 Aqui você encontra os conteúdos teóricos e referências da disciplina de *Semiótica aplicada a jogos*.
 
-## Aulas
+## Leituras
 
-### 09/09 - [[A05 Simulação e representação]]
+#### 30/09 - [Game Classification and Game Design: Construction Through Critical Analysis - 
+Christian Elverdam](https://db.tt/LCLqyupi)
+
+## Aulas
+##### 09/09 - [[A05 Simulação e representação]]
 
 ##### 02/09 - [[A04 Semiótica e design]]
 ##### 19/08 e 26/08 - [[A03 Semiótica e linguagem]]
