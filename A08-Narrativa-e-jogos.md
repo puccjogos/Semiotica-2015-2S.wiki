@@ -8,7 +8,7 @@ A aula de hoje tem como tema a questão da narrativa e sua relação com os jogo
 
 ![Naufrágio da Medusa](http://upload.wikimedia.org/wikipedia/commons/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg)
 
-![Jantar de Balthazar, Rembrandt.](https://upload.wikimedia.org/wikipedia/commons/0/0e/Rembrandt-Belsazar.jpg)
+![Jantar de Balthazar, Rembrandt.](http://2.bp.blogspot.com/-iwk6eXoBzyk/UlAmuo9pDZI/AAAAAAAAH30/a2aEbPuiYY0/s1600/Rembrandt%2527s+Belshazzar%2527s+Feast.jpg)
 
 > Narrativa é uma representação de um evento ou uma série de eventos. (ABBOT, 2008)
 
