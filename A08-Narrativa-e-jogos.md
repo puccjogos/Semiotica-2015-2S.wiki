@@ -6,9 +6,9 @@ A aula de hoje tem como tema a questão da narrativa e sua relação com os jogo
 
 > Narrativa é a principal maneira com que nossa espécie organiza o seu entendimento do tempo. (ABBOT, 2008)
 
-![Naufrágio]()
+![Naufrágio da Medusa](http://upload.wikimedia.org/wikipedia/commons/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg)
 
-![Jantar de Balthazar, Rembrandt.]()
+![Jantar de Balthazar, Rembrandt.](https://upload.wikimedia.org/wikipedia/commons/0/0e/Rembrandt-Belsazar.jpg)
 
 > Narrativa é uma representação de um evento ou uma série de eventos. (ABBOT, 2008)
 
