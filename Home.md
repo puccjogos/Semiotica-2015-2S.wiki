@@ -2,7 +2,8 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Sem
 
 ## Aulas
 
-### 07/10 - [[A08 Narrativa e jogos]]
+### 14/10 - [Debate: narrativa e jogos](https://docs.google.com/presentation/d/1t50CYMS37bQS41ji_ELViNnLyCDzUYVDNFwpwBg3wgQ/pub?start=false&loop=false&delayms=60000)
+##### 07/10 - [[A08 Narrativa e jogos]]
 ##### 30/09 - [[A07 Tipologias de jogos]]
 ##### 09/09 - [[A05 Simulação e representação]]
 ##### 02/09 - [[A04 Semiótica e design]]
