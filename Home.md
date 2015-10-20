@@ -17,4 +17,5 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Sem
 
 ## Exercícios
 
-### 15/09 - [[E01 Definições de jogos]]
+### 23/10 - [[E02 Análise narrativa]]
+##### 15/09 - [[E01 Definições de jogos]]
