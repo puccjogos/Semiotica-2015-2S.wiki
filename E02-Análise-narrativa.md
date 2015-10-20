@@ -1,4 +1,4 @@
-Prazo: extendido para dia 23/10.
+Prazo: estendido para dia 23/10.
 
 Entrega: por email, em **.doc**.
 
