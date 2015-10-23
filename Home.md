@@ -14,7 +14,8 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Sem
 
 ## Leituras
 
-### 28/09 - [FOLKERTS, J. Video Games, Walking the Fine Line between Art and Entertainment. Think Design Play: The fifth international conference of the Digital Research Association (DIGRA), p. 1–13, 2011.](http://www.digra.org/wp-content/uploads/digital-library/11310.23148.pdf)
+### 28/09 - [NIEDENTHAL, S. What We Talk About When We Talk About Game Aesthetics. Technology, v. 9, p. 15, 2009. 
+](http://www.digra.org:8080/Plone/dl/db/09287.17350.pdf)
 
 ##### 30/09 - [Game Classification and Game Design: Construction Through Critical Analysis - Christian Elverdam](https://db.tt/LCLqyupi)
 
