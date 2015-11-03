@@ -11,4 +11,4 @@ Na atividade desta semana, você deve escolher um dos jogos abaixo do criado Pip
 - [The Stolen Art Gallery](http://www.pippinbarr.com/2015/05/13/the-stolen-art-gallery/)
 - [Let’s Play: Let’s Play: Ancient Greek Punishment: Art Edition Edition](http://www.pippinbarr.com/games/letsplayletsplayancientgreekpunishmentarteditionedition/)
 - [Trolley Problem](http://www.pippinbarr.com/games/trolleyproblem/TrolleyProblem.html)
-- [The Artisi is Present](http://www.pippinbarr.com/games/theartistispresent/TheArtistIsPresent.html)
+- [The Artist is Present](http://www.pippinbarr.com/games/theartistispresent/TheArtistIsPresent.html)
