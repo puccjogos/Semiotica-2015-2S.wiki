@@ -2,7 +2,7 @@ Prazo: 07/11.
 
 Entrega: um arquivo .doc por email. Essa tarefa é individual e não serão aceitas entregas durante horário de aula.
 
-Na atividade desta semana, você deve escolher um dos jogos abaixo do criado Pippin Barr e analisá-lo levando em consideração os conceitos e leituras das últimas duas semanas sobre estética e arte em jogos. Espero uma página de texto.
+Na atividade desta semana, você deve escolher um dos jogos abaixo do criador Pippin Barr e analisá-lo levando em consideração os conceitos e leituras das últimas duas semanas sobre estética e arte em jogos. Espero uma página de texto.
 
 ### Lista de jogos aceitos
 
