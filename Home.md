@@ -20,5 +20,6 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Sem
 
 ## Exercícios
 
-### 23/10 - [[E02 Análise narrativa]]
+### 07/11 - [[E03 Análise de um jogo de Pippin Barr]]
+##### 23/10 - [[E02 Análise narrativa]]
 ##### 15/09 - [[E01 Definições de jogos]]
