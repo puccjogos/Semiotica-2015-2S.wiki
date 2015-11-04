@@ -2,7 +2,7 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de *Sem
 
 ## Aulas
 
-### 04/11 - [A11 Debate: jogos, estética, arte](https://docs.google.com/presentation/d/16CMd4F7mGui7v8865jYhq7WXEexKsABJQvUpt8yeSqs/edit?usp=sharing)
+### 04/11 - [A11 Debate: jogos, estética, arte](https://docs.google.com/presentation/d/16CMd4F7mGui7v8865jYhq7WXEexKsABJQvUpt8yeSqs/pub?start=false&loop=false&delayms=60000)
 ##### 21/10 - [[A10 Introdução: estética e arte]]
 ##### 14/10 - [A09 Debate: narrativa e jogos](https://docs.google.com/presentation/d/1t50CYMS37bQS41ji_ELViNnLyCDzUYVDNFwpwBg3wgQ/pub?start=false&loop=false&delayms=60000)
 ##### 07/10 - [[A08 Narrativa e jogos]]
