@@ -1,4 +1,4 @@
-Aqui está a lista de trabalhos entregues. Vou aceitar envios atrasados até esta sexta-feira, **dia 04/12**. As resenhas de aprendizado devem ser entregues até esta mesma data, por email. Quanto à prova, no final do post está a lista de alunos que tiraram notas abaixo de 50%. A prova de recuperação será nesta quarta-feira, conforme avisado anteriormente em sala.
+Aqui está a lista de trabalhos entregues. Vou aceitar envios atrasados até esta sexta-feira, **dia 04/12**. As resenhas de aprendizado devem ser entregues até esta mesma data, por email. Quanto à prova, no final do post está a lista de alunos que tiraram notas abaixo de 50%. A prova de recuperação será nesta quarta-feira, **dia 02/12**, conforme avisado anteriormente em sala.
 
 Lembrando que a composição da nota final é:
 
