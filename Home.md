@@ -1,5 +1,7 @@
 Aqui você encontra os conteúdos teóricos e referências da disciplina de *Semiótica aplicada a jogos*.
 
+## [[Avaliação]]
+
 ## Aulas
 
 ### 11/11 - [A12 Jogos e documentário](https://docs.google.com/presentation/d/1ibVkJS-3Xj4fssZ7uyrHscMC3mRPwq358IOMf-7qsbM/pub?start=false&loop=false&delayms=60000)
