@@ -75,3 +75,14 @@ Abraço.
 * LEONARDO HENRIQUE ANDRADE DE TOLEDO
 * JOYCE DE LANA LOPES FERREIRA
 * BRUNO FELIPE RIBEIRO
+
+---
+
+### Sobre a resenha de aprendizado
+
+É um texto curto, individual, com 1 página de duração. A resenha crítica de aprendizado deve articular conceitos e métodos discutidos nas aulas e a sua experiências prática com o conteúdo em questão. Exemplos de assuntos a serem discutidos:
+
+- O que mais lhe interessou?
+- Que ferramentas práticas e conceitos teóricos lhe pareceram mais relevantes? Quais menos?
+- Que aspectos dos conteúdos trabalhados se encaixou melhor ou pior em sua forma de trabalho?
+- O que faria diferente se fosse fazer a disciplina novamente?
